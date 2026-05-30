@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>RETRO-SEARCH ENGINE</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+
+
+<body>
+    <div class="crt-overlay"></div>
+    <div class="scanlines"></div>
+
+    <div class="container">
+        <div class="glitch-wrapper">
+            <h1 class="glitch" data-text="RETRO-SEARCH">RETRO-SEARCH</h1>
+        </div>
+        <div class="tagline"> ◢ THE FUTURE IS ANALOG ◣ </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="SEARCH QUERY..." autocomplete="off">
+            <button id="searchBtn"> ⟫ EXECUTE ⟪ </button>
+        </div>
+
+        <div class="engine-select">
+            <label><input type="radio" name="engine" value="duckduckgo" checked> DUCKDUCKGO (BING MIRROR)</label>
+            <label><input type="radio" name="engine" value="google"> GOOGLE (via API - requires key)</label>
+            <label><input type="radio" name="engine" value="baidu"> BAIDU (via proxy - experimental)</label>
+        </div>
+
+        <div id="results" class="results">
+            <div class="status"> > Awaiting INPUT...</div>
+        </div>
+
+        <div class="footer">
+            <span class="blink">⦾</span> RETRO-SEARCH v1.0 <span class="blink">⦾</span><span class="blink"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
